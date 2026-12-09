@@ -89,6 +89,8 @@ Anyone who can reach a server that has no token and no paired device can type in
 Ovis listens on `127.0.0.1` by default. Do not bind it to `0.0.0.0` or a LAN address, or put it
 behind a proxy other people can reach, without a token (`OVIS_TOKEN`).
 
+On a PC other people log in to, set a token too: without it, any local user counts as this PC.
+
 With the herdr plugin, this creates a token without printing it and restarts Ovis:
 
 ```bash
